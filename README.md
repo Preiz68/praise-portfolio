@@ -46,8 +46,8 @@ If you'd like to run this project locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/3d-portfolio.git
-   cd 3d-portfolio
+   git clone https://github.com/Preiz68/praise-portfolio.git
+   cd praise-portfolio
    ```
 2. Install dependencies:
    ```bash
